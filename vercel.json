@@ -7,7 +7,8 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/calendar", "destination": "https://calendar.eventsmc.xyz", "permanent": true },
-    { "source": "/mac", "destination": "https://api.eventsmc.xyz/api/download/mac", "permanent": false }
+    { "source": "/mac", "destination": "https://api.eventsmc.xyz/api/download/mac", "permanent": false },
+    { "source": "/linux", "destination": "https://api.eventsmc.xyz/api/download/linux", "permanent": false }
   ],
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/sitemap-index.xml" }
