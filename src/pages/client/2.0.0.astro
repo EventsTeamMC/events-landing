@@ -14,7 +14,6 @@ import gallery from '../../assets/shots/v2/gallery.png';
 import evacLive from '../../assets/shots/v2/evac-live.png';
 
 const p = product('client');
-const BETA = 'https://github.com/EventsTeamMC/events-client-releases/releases/tag/v2.0.0-beta.2';
 // 20:00 en Madrid del 15 de noviembre de 2026.
 const OPENS = '2026-11-15T19:00:00Z';
 
@@ -78,11 +77,11 @@ const groups = [
 ] as const;
 ---
 <Base
-    title="Events Client 2.0 · Beta pública"
+    title="Events Client 2.0"
     description="Events Client 2.0: motor nuevo, más ligero y rápido de abrir. Inicio con amigos de Discord, temas, skins, galería y Explorar."
 >
     <div style={`--tone:${p.tone}`}>
-        <PageHero product={{ ...p, name: 'Events Client 2.0 · Beta' }} title="Events Client 2.0." titleDim="Más ligero. Más rápido." lead="Motor nuevo y nativo, Inicio con tus amigos de Discord y un tema nuevo. Abre en 1,9 segundos y pesa seis veces menos.">
+        <PageHero product={{ ...p, name: 'Events Client 2.0' }} title="Events Client 2.0." titleDim="Más ligero. Más rápido." lead="Motor nuevo y nativo, Inicio con tus amigos de Discord y un tema nuevo. Abre en 1,9 segundos y pesa seis veces menos.">
             <Fragment slot="actions">
                 <div class="gate" data-gate>
                     <div class="cd" data-cd role="timer" aria-label="Tiempo hasta la apertura de la beta">
@@ -94,7 +93,7 @@ const groups = [
                         <p class="cd-t">La beta abre a las 20:00</p>
                     </div>
                     <div class="dl" data-dl-btns>
-                        <a class="btn btn-primary btn-lg" href={BETA} target="_blank" rel="noopener"><Icon name="download" /> Descargar la beta</a>
+                        <a class="btn btn-primary btn-lg" href="/download"><Icon name="download" /> Descargar</a>
                         <a class="btn btn-ghost btn-lg" href="/mac"><Icon name="apple" /> Para Mac</a>
                     </div>
                 </div>
@@ -196,12 +195,12 @@ const groups = [
                             <p class="cd-t">La beta abre a las 20:00</p>
                         </div>
                         <div class="dl" data-dl-btns>
-                            <a class="btn btn-primary btn-lg" href={BETA} target="_blank" rel="noopener"><Icon name="download" /> Descargar la beta</a>
+                            <a class="btn btn-primary btn-lg" href="/download"><Icon name="download" /> Descargar</a>
                             <a class="btn btn-secondary btn-lg" href="/mac"><Icon name="apple" /> Para Mac</a>
                         </div>
                     </div>
                 </div>
-                <p class="note small">Es una beta: si algo falla, repórtalo con <span class="kbd-code">F1</span> desde el launcher.</p>
+                <p class="note small">Si algo falla, repórtalo con <span class="kbd-code">F1</span> desde el launcher.</p>
             </div>
         </section>
     </div>
