@@ -57,7 +57,7 @@ La landing consigue su objetivo cuando un studio entiende que puede montar su pr
 - La fuente es `events-server/backend/plans.js`.
 - Events+ 1, 3 y 5 cuestan 0,99, 1,99 y 3,99 € al mes. El trimestre cuesta el triple.
 - Custom y SelfHosted se piden por Discord.
-- Events+ 5 es gratis para todos los studios hasta el 1 de enero de 2027.
+- Promo Navidad 2026: Events+ Max (`plus5`) gratis hasta el 07/01/2027 a las 23:59 para los studios de la beta y los aprobados por ticket. No se anuncia como gratis para todos.
 - El plan gratuito tiene límites desde el 1 de octubre de 2026: 1 instancia, 500 MB, 2 cuentas de staff y 100 jugadores a la vez por studio.
 
 **Compra**: los planes se publican **solo en la landing**. Cada botón "Contratar" lleva directamente a la compra en clientes.eventsmc.xyz (`/products/<categoría>/<producto>/checkout?plan=<id>`). clientes.eventsmc.xyz no tiene escaparate propio.
